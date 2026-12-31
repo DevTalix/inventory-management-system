@@ -1,0 +1,9 @@
+alembic==1.20.1
+fastapi==0.162.0
+psycopg[binary]==3.3.6
+pwdlib==0.3.1
+pydantic-settings==2.16.1
+python-jose[cryptography]==3.5.0
+python-multipart==0.0.32
+sqlalchemy==2.1.6
+uvicorn[standard]==0.54.0
